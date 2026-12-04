@@ -2,24 +2,30 @@
 ! Title: Andy's personal filterlist
 ! Description: My personal filterlist.
 ! Homepage: https://github.com/vietanhbui2000/filterlists
-! Version: 20261122223931
+! Version: 20261205013755
 ! Expires: 1 day
 ! Syntax: AdBlock
+
+! Cloudflare: disable cosmetic filtering on the dashboard
+@@||dash.cloudflare.com^$elemhide
 
 ! Google Analytics: fix the account selector
 @@||analytics.google.com^$domain=analytics.google.com
 @@||analytics-alv.google.com^$domain=analytics.google.com
 @@||analyticssuitefrontend-pa.clients6.google.com^$domain=analytics.google.com|clients6.google.com
 
-! Cloudflare: disable cosmetic filtering on the dashboard
-@@||dash.cloudflare.com^$elemhide
-
-! Google Drive: remove "Get more storage" button
-drive.google.com##.Ya-I-ph.jWOVfd-ml-d.AeBiU-kSE8rc-FoKg4d-nh-YoZ4jf.AeBiU-d-Qu-dgl2Hf.AeBiU-d
-
 ! Zalo: remove system banner (which usually just promotes the Zalo PC app), zCloud button on the sidebar
 chat.zalo.me##.--main-window.--web.system-banner__container
 chat.zalo.me##.nav__tabs__bottom > div > .rel.flx-center.flx-al-c.flx-col.flx.leftbar-tab.clickable
+
+! Gmail: remove upgrade button
+mail.google.com##.s1rbBe
+
+! Proton Mail: remove upgrade button
+mail.proton.me##.topnav-list--four-elements.empty\:hidden.items-center.flex-nowrap.flex.gap-1.ml-2.my-0.unstyled.topnav-list > div
+
+! Google Drive: remove "Get more storage" button
+drive.google.com##.Ya-I-ph.jWOVfd-ml-d.AeBiU-kSE8rc-FoKg4d-nh-YoZ4jf.AeBiU-d-Qu-dgl2Hf.AeBiU-d
 
 ! Google Gemini: remove "Get app" button
 gemini.google.com##.ng-star-inserted.top-bar-button
