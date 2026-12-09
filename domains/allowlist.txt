@@ -2,7 +2,7 @@
 # Title: Andy's personal filterlist -- domains to allow
 # Description: My personal filterlist.
 # Homepage: https://github.com/vietanhbui2000/filterlists
-# Version: 20261123162900
+# Version: 20261209114202
 # -----------------------------------------------------------------------------
 
 # Unblock this Google Ads domain so that sites stop nagging to disable ad block
@@ -15,11 +15,16 @@ analytics.google.com
 analytics-alv.google.com
 analyticssuitefrontend-pa.clients6.google.com
 
-# Unblock this YouTube domain to save watching history
-s.youtube.com
-
 # Unblock this Facebook domain to fix the app not working properly
 graph.facebook.com
+
+# Cloudflare categorizes this domain as Ads, Trackers/Analytics
+# unblock this as blocking it will also prevent user from signing in on Zalo Web
+# and/or access and use some Zalo functions properly on mobile app
+id.zalo.me
+
+# Unblock this YouTube domain to save watching history
+s.youtube.com
 
 # Unblock streaming/media hosting sites
 streamtape.to
