@@ -2,7 +2,7 @@
 ! Title: Andy's personal filterlist
 ! Description: My personal filterlist.
 ! Homepage: https://github.com/vietanhbui2000/filterlists
-! Version: 20261205013755
+! Version: 20261211140840
 ! Expires: 1 day
 ! Syntax: AdBlock
 
@@ -26,6 +26,9 @@ mail.proton.me##.topnav-list--four-elements.empty\:hidden.items-center.flex-nowr
 
 ! Google Drive: remove "Get more storage" button
 drive.google.com##.Ya-I-ph.jWOVfd-ml-d.AeBiU-kSE8rc-FoKg4d-nh-YoZ4jf.AeBiU-d-Qu-dgl2Hf.AeBiU-d
+
+! Google Meet: remove "Unlock premium Meet features" section
+meet.google.com##.vI0uPc
 
 ! Google Gemini: remove "Get app" button
 gemini.google.com##.ng-star-inserted.top-bar-button
